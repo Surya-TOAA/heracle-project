@@ -1,0 +1,10 @@
+[0130/051312.739:INFO:CONSOLE:77] "ErrorUtils caught an error:
+
+[uim] Attempting to set multiple UIM tree roots. Expecting only one. Existing root: App, New root: App (multiple-uim-roots)
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/y4/r/rf36R-uhcds.js (77)
+[0130/051314.315:INFO:CONSOLE:113] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yy/r/P4sAprTJYJv.js (113)
+[0130/062659.456:INFO:CONSOLE:113] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yE/r/nXhiWN2GtFW.js (113)
+[0130/065824.811:ERROR:content\browser\network_service_instance_impl.cc:613] Network service crashed or was terminated, restarting service.
+[0130/065829.837:ERROR:content\browser\gpu\gpu_process_host.cc:1006] GPU process exited unexpectedly: exit_code=-1073741510
+[0130/065829.837:WARNING:content\browser\gpu\gpu_process_host.cc:1448] The GPU process has crashed 1 time(s)
